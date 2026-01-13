@@ -1,0 +1,43 @@
+*{
+    font-family: cursive;
+    background-color: ;
+}
+
+body{
+    background-color: #fff7ed;
+}
+
+.header{
+    background-color: #fde68a;
+    text-align: center;
+    color: #92400e;
+}
+
+.menu{
+    text-align: center;
+    background-color: #fed7aa;
+    color: #92400e;
+}
+
+.image{
+    text-align: center;
+}
+
+.section{
+    background-color: white;
+    color: #92400e;
+}
+
+.footer{
+    text-align: center;
+    color: white;
+    background-color: #78350f;
+    margin: 10px 0;
+    height: auto;
+    
+}
+
+.doctor{
+    background-color: white;
+    color: #92400e;
+}
